@@ -23,6 +23,7 @@ how to link images:
 
 how to insert images:
 > `![](图片链接地址)`
+![]()
 
 You can also get more tips from: https://www.jianshu.com/p/q81RER
 
