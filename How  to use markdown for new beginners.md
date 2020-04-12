@@ -18,6 +18,11 @@ if True:
 How to quote,
 > Some one said  I am a hero.
 
+how to link images:
+> [显示文本](链接地址)
+
+how to insert images:
+> ![](图片链接地址)
 
 You can also get more tips from: https://www.jianshu.com/p/q81RER
 
