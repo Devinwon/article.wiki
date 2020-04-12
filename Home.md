@@ -1,9 +1,9 @@
 ### How use markdown for new beginners
 
-# title
-#can be from 1 to 6
+# this is a title
+#can be from 1 to 6,more $s more small
 
-- this is a list or with number like below
+- this is a list without number or with number like below
 1. list1
 2. list2
 
