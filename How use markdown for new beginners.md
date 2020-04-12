@@ -1,5 +1,3 @@
-### How use markdown for new beginners
-
 # this is a title
 #can be from 1 to 6,more $s more small
 
