@@ -1,6 +1,5 @@
 #### In the old version,we had to use `{% load staticfiles %}` to load static files(like js/css/images),but in Djnago 3.0+,use `{% load static %}` instead.You can  also add more configuration in your project setting file to avoid load tag in templates.Just like below
 ```
-
 TEMPLATES = [
     {
         'BACKEND': 'django.template.backends.django.DjangoTemplates',
