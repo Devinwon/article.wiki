@@ -87,7 +87,41 @@ Please choose a way to initialize seafile databases:
 [1] Create new ccnet/seafile/seahub databases
 [2] Use existing ccnet/seafile/seahub databases
 ```
-> 这里我选择了使用已有的数据库
+> 这里我选择了2，使用另外一台机上已有的数据库
+> 选择1或者数据库与应用服务在同一台机子上类似，根据提示机型选择即可。
+
+```
+What is the host of mysql server?
+[ default "localhost" ]172.16.1.15
+```
+> 由于我选择了2，这里需要提供mysql数据库服务器地址，
+
+```
+From which hosts could the mysql account be used?
+[ default "%" ]
+```
+> 默认任意都可以
+
+```
+What is the port of mysql server?
+[ default "3306" ]
+```
+> 默认3306端口，需要可以自行修改，但注意要与你的数据库保持一致，否则连不上
+
+```
+Which mysql user to use for seafile?
+[ mysql user for seafile ]
+```
+> seafile使用哪个用户来连接mysql,这里不能使用root用户
+> 可自行在数据库上新建一个用户,如devin
+> 新建后进行测试连接，成功才可。
+> 测试连接不成功的话，需要以root用户登录并执行下操作
+```
+use mysql;
+update user set host = '%' where user = 'devin';
+FLUSH PRIVILEGES;
+```
+
 
 
 
