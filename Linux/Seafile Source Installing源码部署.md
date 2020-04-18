@@ -321,7 +321,7 @@ Done.
 > 至此，seafile服务器配置、启动成功，可以正常访问。
 
 #### 6. 访问截图
-
+[![20-04-18-1705-1.png](https://i.postimg.cc/7ZthspZp/20-04-18-1705-1.png)](https://postimg.cc/RWfvqpfR)
 
 
 
