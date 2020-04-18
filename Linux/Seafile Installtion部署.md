@@ -15,10 +15,10 @@
 `yum install python python-setuptools MySQL-python python-urllib3 python-ldap -y`
 
 ### 安装步骤
-1. 下载安装包
+#### 1. 下载安装包
 `wget http://seafile-downloads.oss-cn-shanghai.aliyuncs.com/seafile-server_7.0.5_x86-64.tar.gz`
 
-2. 解压
+#### 2. 解压
 `
 tar -xvf seafile-server_7.0.5_x86-64.tar.gz
 `
@@ -52,7 +52,7 @@ tar -xvf seafile-server_7.0.5_x86-64.tar.gz
 ```
 > tips:跟seafile 相关的配置文件都可以放在 /opt/seafile/conf 目录下，便于集中管理.后续升级时,你只需要解压最新的安装包到 /opt/seafile 目录下.
 
-3. 运行安装脚本,
+#### 3. 运行安装脚本,
 - 执行脚本 
 `./setup-seafile-mysql.sh`
 - 并根据提示进行操作
@@ -256,7 +256,7 @@ for information.
 
 14 directories, 18 files
 ```
-4. 修改端口配置,conf/gunicorn.conf
+#### 4. 修改端口配置,conf/gunicorn.conf
 ```
 [root@MiWiFi-R1D-srv conf]# pwd
 /opt/seafile/conf
@@ -264,6 +264,7 @@ for information.
 ```
 - 修改ip与端口，bind = "0.0.0.0:8000"，最后保存
 - 默认8000端口没有开启，需要先开启
+
 a, 开启端口（8082同样操作）
 ```
 firewall-cmd --zone=public --add-port=8000/tcp --permanent
@@ -277,7 +278,8 @@ c, 查看是否开启,(yes表示开启)
 firewall-cmd --query-port=8000/tcp
 ```
 
-5. 启动服务器
+#### 5. 启动服务器
+
 a, 启动seafile
 ```
 [root@MiWiFi-R1D-srv seafile-server-latest]# pwd
@@ -318,7 +320,7 @@ Done.
 ```
 > 至此，seafile服务器配置、启动成功，可以正常访问。
 
-6. 
+#### 6. 
 
 
 
