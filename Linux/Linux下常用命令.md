@@ -35,7 +35,7 @@
 
 > 查看IP
 ### ip add
-    > 或者
+   > 或者
 ### ifconfig
 
 
