@@ -5,10 +5,10 @@
 # @Last Modified time: 2020-04-18 14:44:03  
 ```
 
-### 运行环境
+### 系统运行环境
 > CentOS 7
 
-### seafile版本
+### seafile程序版本
 > seafile 7.0.5(stable)
 
 ### 依赖环境
@@ -52,7 +52,7 @@ tar -xvf seafile-server_7.0.5_x86-64.tar.gz
 ```
 > tips:跟seafile 相关的配置文件都可以放在 /opt/seafile/conf 目录下，便于集中管理.后续升级时,你只需要解压最新的安装包到 /opt/seafile 目录下.
 
-#### 3. 运行安装脚本,
+#### 3. 运行安装脚本
 - 执行脚本 
 `./setup-seafile-mysql.sh`
 - 并根据提示进行操作
@@ -320,7 +320,8 @@ Done.
 ```
 > 至此，seafile服务器配置、启动成功，可以正常访问。
 
-#### 6. 
+#### 6. 访问截图
+
 
 
 
