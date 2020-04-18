@@ -1,9 +1,9 @@
-'''
+```
 # @Author: Devin
 # @Date: 2020-04-18 14:44:03
 # @Last Modified by:   Devin
 # @Last Modified time: 2020-04-18 14:44:03  
-'''
+```
 
 ### 运行环境
 > CentOS 7
@@ -53,8 +53,9 @@ tar -xvf seafile-server_7.0.5_x86-64.tar.gz
 > tips:跟seafile 相关的配置文件都可以放在 /opt/seafile/conf 目录下，便于集中管理.后续升级时,你只需要解压最新的安装包到 /opt/seafile 目录下.
 
 3. 运行安装脚本,
-执行脚本 `./setup-seafile-mysql.sh`
-并根据提示进行操作
+- 执行脚本 
+`./setup-seafile-mysql.sh`
+- 并根据提示进行操作
 ```
 What is the name of the server? It will be displayed on the client.
 3 - 15 letters or digits
@@ -87,8 +88,8 @@ Please choose a way to initialize seafile databases:
 [1] Create new ccnet/seafile/seahub databases
 [2] Use existing ccnet/seafile/seahub databases
 ```
-> 这里我选择了2，使用另外一台机上已有的数据库
-> 选择1或者数据库与应用服务在同一台机子上类似，根据提示机型选择即可。
+- 这里我选择了2，使用另外一台机上已有的数据库
+- 选择1或者数据库与应用服务在同一台机子上类似，根据提示机型选择即可。
 
 ```
 What is the host of mysql server?
@@ -112,10 +113,10 @@ What is the port of mysql server?
 Which mysql user to use for seafile?
 [ mysql user for seafile ]
 ```
-> seafile使用哪个用户来连接mysql,这里不能使用root用户
-> 可自行在数据库上新建一个用户,如devin
-> 新建后进行测试连接，成功才可。
-> 测试连接不成功的话，需要以root用户登录并执行下操作
+- seafile使用哪个用户来连接mysql,这里不能使用root用户
+- 可自行在数据库上新建一个用户,如devin
+- 新建后进行测试连接，成功才可。
+- 测试连接不成功的话，需要以root用户登录并执行下操作
 ```
 use mysql;
 update user set host = '%' where user = 'devin';
