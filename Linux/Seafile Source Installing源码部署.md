@@ -265,7 +265,7 @@ for information.
 - 修改ip与端口，bind = "0.0.0.0:8000"，最后保存
 - 默认8000端口没有开启，需要先开启
 
-a, 开启端口（8082同样操作）
+a, 开启端口（8082不开启无法上传文件，操作同理）
 ```
 firewall-cmd --zone=public --add-port=8000/tcp --permanent
 ```
