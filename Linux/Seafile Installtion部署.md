@@ -65,23 +65,17 @@ What is the name of the server? It will be displayed on the client.
 What is the ip or domain of the server?
 For example: www.mycompany.com, 192.168.1.101
 [ This server's ip or domain ] 172.16.1.14
-
 ```
 ```
 Where do you want to put your seafile data?
 Please use a volume with enough free space
 [ default "/opt/seafile/seafile-data" ]
-
 ```
-
 ```
 Which port do you want to use for the seafile fileserver?
 [ default "8082" ]
-
-
 ```
 ```
-
 -------------------------------------------------------
 Please choose a way to initialize seafile databases:
 -------------------------------------------------------
