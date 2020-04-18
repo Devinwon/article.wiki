@@ -52,30 +52,42 @@ tar -xvf seafile-server_7.0.5_x86-64.tar.gz
 ```
 > tips:跟seafile 相关的配置文件都可以放在 /opt/seafile/conf 目录下，便于集中管理.后续升级时,你只需要解压最新的安装包到 /opt/seafile 目录下.
 
-3. 运行安装脚本,并根据提示进行操作
-> ./setup-seafile-mysql.sh
-    > What is the name of the server? It will be displayed on the client.
-    > 3 - 15 letters or digits
-    > [ server name ] SG_Disk
-    >                          
-    > What is the ip or domain of the server?
-    > For example: www.mycompany.com, 192.168.1.101
-    > [ This server's ip or domain ] 172.16.1.14
-    >                          
-    > Where do you want to put your seafile data?
-    > Please use a volume with enough free space
-    > [ default "/opt/seafile/seafile-data" ]
-    >     
-    > Which port do you want to use for the seafile fileserver?
-    > [ default "8082" ]                     
-    > 
-    > -------------------------------------------------------
+3. 运行安装脚本,
+执行脚本 `./setup-seafile-mysql.sh`
+并根据提示进行操作
+```
+What is the name of the server? It will be displayed on the client.
+3 - 15 letters or digits
+[ server name ] SG_Disk
+```
+```
+What is the ip or domain of the server?
+For example: www.mycompany.com, 192.168.1.101
+[ This server's ip or domain ] 172.16.1.14
+
+```
+```
+Where do you want to put your seafile data?
+Please use a volume with enough free space
+[ default "/opt/seafile/seafile-data" ]
+
+```
+
+```
+Which port do you want to use for the seafile fileserver?
+[ default "8082" ]
+
+
+```
+```
+
+-------------------------------------------------------
 Please choose a way to initialize seafile databases:
 -------------------------------------------------------
-
 [1] Create new ccnet/seafile/seahub databases
 [2] Use existing ccnet/seafile/seahub databases
-    > 
+```
+> 这里我选择了使用已有的数据库
 
 
 
