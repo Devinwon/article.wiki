@@ -76,7 +76,6 @@ nginx: configuration file /usr/local/nginx/conf/nginx.conf test is successful
 [root@MiWiFi-R1D-srv seafile-server-latest]# ./seafile.sh start
 [root@MiWiFi-R1D-srv seafile-server-latest]# ./seahub.sh start
 ``
-8, [] 浏览访问
-http://172.16.1.14:8000/
+8, [] 浏览访问http://172.16.1.14:8000/
 [![20-04-18-1705-1.png](https://i.postimg.cc/7ZthspZp/20-04-18-1705-1.png)](https://postimg.cc/RWfvqpfR)
 
