@@ -1,7 +1,9 @@
 ### 0,下载并安装nginx，于目录/opt/nginx下
+
 ### 1,  wget 
 > wget 时比较慢，可以本地下载后再上传或者考虑换源
 ### 2,  ./configure
+
 > 出现错误，
     [X] C compiler cc is not found
     [X] PCRE library ... not found，
@@ -26,7 +28,9 @@ nginx http uwsgi temporary files: "uwsgi_temp"
 nginx http scgi temporary files: "scgi_temp"
 ```
 ### 3,  make && make install
+
 ### 4,  基本配置
+
 > 找到/usr/local/nginx/conf/nginx.conf配置文件，根据实际进行修改配置。
 > 主要是server下的配置，参考如下：
 ```
@@ -56,6 +60,7 @@ location / {
         }
 ```
 ### 5，  测试配置
+
 > 找到nginx位置,上文有给出。/usr/local/nginx/sbin
 > 执行`./nginx -t`
 如下则配置OK，测试通过。
@@ -65,10 +70,12 @@ nginx: the configuration file /usr/local/nginx/conf/nginx.conf syntax is ok
 nginx: configuration file /usr/local/nginx/conf/nginx.conf test is successful
 ```
 ### 6，  加载配置
+
 `./nginx -s reload`出现错误如下（找不到对应的PID），需要关联注册
 `/usr/local/nginx/sbin/nginx -c /usr/local/nginx/conf/nginx.conf`再次reload即可。
 
 ### 7，  启动服务
+
 ```
 [root@MiWiFi-R1D-srv seafile-server-latest]# pwd
 /opt/seafile/seafile-server-latest
