@@ -327,45 +327,43 @@ Done.
 为了保证每次重启后seafile等服务能够自动重启，建议配置自动重启脚本文件，具体如下：
 - seafile配置
 　创建seafile单元文件/etc/systemd/system/seafile.service  
-<br>
-　```
-    [Unit]
-    Description=Seafile Server
-    After=network.target mysql.service
+```
+[Unit]
+Description=Seafile Server
+After=network.target mysql.service
 
-    [Service]
-    Type=oneshot
-    ExecStart=/opt/seafile/seafile-server-latest/seafile.sh start
-    ExecStop=/opt/seafile/seafile-server-latest/seafile.sh stop
-    RemainAfterExit=yes
-    User=root
-    Group=root
+[Service]
+Type=oneshot
+ExecStart=/opt/seafile/seafile-server-latest/seafile.sh start
+ExecStop=/opt/seafile/seafile-server-latest/seafile.sh stop
+RemainAfterExit=yes
+User=root
+Group=root
 
-    [Install]
-    WantedBy=multi-user.target
-　```
+[Install]
+WantedBy=multi-user.target
+```
 - seahub配置
 　创建seahub单元/etc/systemd/system/seahub.service    
-<br>
-　```
-    [Unit]
-    Description=Seafile Hub
-    After=network.target seafile.service
+```
+[Unit]
+Description=Seafile Hub
+After=network.target seafile.service
 
-    [Service]
-    Type=oneshot
-    ExecStart=/opt/seafile/seafile-server-latest/seahub.sh start-fastcgi
-    ExecStop=/opt/seafile/seafile-server-latest/seahub.sh stop
-    RemainAfterExit=yes
-    User=root
-    Group=root
+[Service]
+Type=oneshot
+ExecStart=/opt/seafile/seafile-server-latest/seahub.sh start-fastcgi
+ExecStop=/opt/seafile/seafile-server-latest/seahub.sh stop
+RemainAfterExit=yes
+User=root
+Group=root
 
-    [Install]
-    WantedBy=multi-user.target 
-  ```
+[Install]
+WantedBy=multi-user.target 
+```
 - 启动服务，保证重启后自动执行上述脚本
-　`sudo systemctl enable seafile`
-　`sudo systemctl enable seahub`
+　`sudo systemctl enable seafile`  
+　`sudo systemctl enable seahub`   
 - 验证是否成功
 　`sudo systemctl status seafile`
 　`sudo systemctl status seahub`
