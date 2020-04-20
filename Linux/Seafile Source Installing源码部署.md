@@ -326,7 +326,8 @@ Done.
 ### 7. 自动重启配置
 为了保证每次重启后seafile等服务能够自动重启，建议配置自动重启脚本文件，具体如下：
 - seafile配置
-　创建seafile单元文件/etc/systemd/system/seafile.service
+　创建seafile单元文件/etc/systemd/system/seafile.service  
+<br>
 　```
     [Unit]
     Description=Seafile Server
@@ -344,7 +345,8 @@ Done.
     WantedBy=multi-user.target
 　```
 - seahub配置
-　创建seahub单元/etc/systemd/system/seahub.service
+　创建seahub单元/etc/systemd/system/seahub.service    
+<br>
 　```
     [Unit]
     Description=Seafile Hub
