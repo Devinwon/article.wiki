@@ -5,9 +5,9 @@
 ---
 ### 2,  ./configure
 
-> 出现错误，
-　[X] C compiler cc is not found
-　[X] PCRE library ... not found，
+> 出现错误，<br>
+　[ ] C compiler cc is not found
+　[ ] PCRE library ... not found，
 　
 > `yum -y install gcc-c++`
 > `yum -y install  pcre-devel`
