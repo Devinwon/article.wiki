@@ -362,11 +362,11 @@ Group=root
 WantedBy=multi-user.target 
 ```
 - 启动服务，保证重启后自动执行上述脚本
-　`sudo systemctl enable seafile`  
-　`sudo systemctl enable seahub`   
+`sudo systemctl enable seafile`  
+`sudo systemctl enable seahub`   
 - 验证是否成功
-　`sudo systemctl status seafile`
-　`sudo systemctl status seahub`
+`sudo systemctl status seafile`
+`sudo systemctl status seahub`
 
 
 
