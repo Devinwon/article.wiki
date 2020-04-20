@@ -1,7 +1,8 @@
 ### 0,下载并安装nginx，于目录/opt/nginx下
-
+---
 ### 1,  wget 
 > wget 时比较慢，可以本地下载后再上传或者考虑换源
+---
 ### 2,  ./configure
 
 > 出现错误，
@@ -27,10 +28,10 @@ nginx http fastcgi temporary files: "fastcgi_temp"
 nginx http uwsgi temporary files: "uwsgi_temp"
 nginx http scgi temporary files: "scgi_temp"
 ```
+---
 ### 3,  make && make install
-
+---
 ### 4,  基本配置
-
 > 找到/usr/local/nginx/conf/nginx.conf配置文件，根据实际进行修改配置。
 > 主要是server下的配置，参考如下：
 ```
@@ -59,8 +60,8 @@ location / {
 	        root  /opt/seafile/seafile-server-latest/seahub;
         }
 ```
+---
 ### 5，  测试配置
-
 > 找到nginx位置,上文有给出。/usr/local/nginx/sbin
 > 执行`./nginx -t`
 如下则配置OK，测试通过。
@@ -69,11 +70,12 @@ location / {
 nginx: the configuration file /usr/local/nginx/conf/nginx.conf syntax is ok
 nginx: configuration file /usr/local/nginx/conf/nginx.conf test is successful
 ```
+---
 ### 6，  加载配置
 
 `./nginx -s reload`出现错误如下（找不到对应的PID），需要关联注册
 `/usr/local/nginx/sbin/nginx -c /usr/local/nginx/conf/nginx.conf`再次reload即可。
-
+---
 ### 7，  启动服务
 
 ```
@@ -82,6 +84,7 @@ nginx: configuration file /usr/local/nginx/conf/nginx.conf test is successful
 [root@MiWiFi-R1D-srv seafile-server-latest]# ./seafile.sh start
 [root@MiWiFi-R1D-srv seafile-server-latest]# ./seahub.sh start
 ```
+---
 ### 8,  浏览访问http://172.16.1.14:8000/
 [![20-04-18-1705-1.png](https://i.postimg.cc/7ZthspZp/20-04-18-1705-1.png)](https://postimg.cc/RWfvqpfR)
 
