@@ -8,7 +8,7 @@
 > 出现错误，<br>
 　[ ] C compiler cc is not found
 　[ ] PCRE library ... not found，
-　
+
 > `yum -y install gcc-c++`
 > `yum -y install  pcre-devel`
 > `yum -y install  zlib-devel`
