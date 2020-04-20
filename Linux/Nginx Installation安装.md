@@ -6,8 +6,9 @@
 ### 2,  ./configure
 
 > 出现错误，
-    [X] C compiler cc is not found
-    [X] PCRE library ... not found，
+　[X] C compiler cc is not found
+　[X] PCRE library ... not found，
+　
 > `yum -y install gcc-c++`
 > `yum -y install  pcre-devel`
 > `yum -y install  zlib-devel`
@@ -71,10 +72,9 @@ nginx: the configuration file /usr/local/nginx/conf/nginx.conf syntax is ok
 nginx: configuration file /usr/local/nginx/conf/nginx.conf test is successful
 ```
 ---
-### 6，  加载配置
-
-`./nginx -s reload`出现错误如下（找不到对应的PID），需要关联注册
-`/usr/local/nginx/sbin/nginx -c /usr/local/nginx/conf/nginx.conf`再次reload即可。
+### 6，  加载配置<br>
+- `./nginx -s reload`出现错误如下（找不到对应的PID），需要关联注册
+- `/usr/local/nginx/sbin/nginx -c /usr/local/nginx/conf/nginx.conf`再次reload即可。
 ---
 ### 7，  启动服务
 
