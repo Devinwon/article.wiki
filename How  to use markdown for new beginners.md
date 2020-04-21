@@ -34,6 +34,20 @@ this is another line
 - first  
     - sub1  
     - sub2
-- second
+- second  
+
+- <kbd></kbd>  
+    - <kbd>四周有边框</kbd>  
+- <b></b>  
+    - <b>我变粗了</b>  
+- <i></i>  
+    - <i>我倾斜了</i>  
+- <em></em>  
+    - <em>这是啥</em>  
+- <sup></sup>  
+    - <sup>新样式</sup>  
+- <sub></sub>  
+    - <sub>最后一个</sub>
+
 You can also get more tips from: https://www.jianshu.com/p/q81RER
 
