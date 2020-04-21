@@ -327,7 +327,7 @@ Done.
 为了保证每次重启后seafile等服务能够自动重启，建议配置自动重启脚本文件，具体如下：
 - seafile配置
 　创建seafile单元文件/etc/systemd/system/seafile.service  
-```
+```bash
 [Unit]
 Description=Seafile Server
 After=network.target mysql.service

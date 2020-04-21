@@ -26,7 +26,7 @@ how to insert images:
 ![]()
 
 
-start a new line(two blanks and enter)
+start a new line(two blanks and enter,两个空格后换行)
 this is a line  
 this is another line
 
