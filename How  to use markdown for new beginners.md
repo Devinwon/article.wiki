@@ -36,18 +36,18 @@ this is another line
     - sub2
 - second  
 
-- <kbd></kbd>  
+- `<kbd></kbd>`  
     - <kbd>四周有边框</kbd>  
-- <b></b>  
+- `<b></b>`  
     - <b>我变粗了</b>  
-- <i></i>  
+- `<i></i>`  
     - <i>我倾斜了</i>  
-- <em></em>  
+- `<em></em>`  
     - <em>这是啥</em>  
-- <sup></sup>  
-    - <sup>新样式</sup>  
-- <sub></sub>  
-    - <sub>最后一个</sub>
+- `<sup></sup>`  
+    - <sup>右上</sup>  
+- `<sub></sub>`  
+    - <sub>右下</sub>
 
 You can also get more tips from: https://www.jianshu.com/p/q81RER
 
