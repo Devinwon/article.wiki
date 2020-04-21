@@ -91,7 +91,7 @@ nginx: configuration file /usr/local/nginx/conf/nginx.conf test is successful
 [![20-04-21-1059-1.png](https://i.postimg.cc/v8zXnbW7/20-04-21-1059-1.png)](https://postimg.cc/vD4WFR2D)
 
 ---
-### 9, 其他配置
+### 9, 后续配置
 登入页面后，需要进入系统设置中对SERVICE_URL、FILE_SERVER_ROOT进行修改。
 
 
@@ -100,12 +100,12 @@ SERVICE_URL：http://172.16.1.14:8000；<br>
 FILE_SERVER_ROOT：http://172.16.1.14:8082；<br>
 
 
-Ninx代理后可修改为：
-SERVICE_URL：http://172.16.1.14:8000；
-FILE_SERVER_ROOT：http://172.16.1.14/seafhttp；
+Ninx代理后可修改为：<br>
+SERVICE_URL：http://172.16.1.14:8000；<br>
+FILE_SERVER_ROOT：http://172.16.1.14/seafhttp；<br>
 
 
-如果启用了域名，设置如下：
-nginx配置文件中 server_name:www.abc.com；
-SERVICE_URL：http://www.abc.com；
+如果启用了域名，设置如下：<br>
+nginx配置文件中 server_name:www.abc.com；<br>
+SERVICE_URL：http://www.abc.com；<br>
 FILE_SERVER_ROOT：http://www.abc.com/seafhttp；
