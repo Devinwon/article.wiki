@@ -320,10 +320,10 @@ Done.
 ```
 > 至此，seafile服务器配置、启动成功，可以正常访问。
 
-#### 6. 访问截图
+#### 6. 访问截图  
 [![20-04-18-1705-1.png](https://i.postimg.cc/7ZthspZp/20-04-18-1705-1.png)](https://postimg.cc/RWfvqpfR)
 ---
-### 7. 自动重启配置
+### 7. 自动重启配置  
 为了保证每次重启后seafile等服务能够自动重启，建议配置自动重启脚本文件，具体如下：
 - seafile配置
 　创建seafile单元文件/etc/systemd/system/seafile.service  
