@@ -10,7 +10,7 @@ single line by
 `print("This is a single line code")`
 
 multilines by 
-```
+```python
 if True:
     print("Yes...")
 ```
