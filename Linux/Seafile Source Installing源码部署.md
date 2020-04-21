@@ -24,7 +24,7 @@ tar -xvf seafile-server_7.0.5_x86-64.tar.gz
 `
 
 为了之后的操作与本文一致，请保证此时你的目录如下：
-```
+```s
 [root@MiWiFi-R1D-srv seafile]# pwd
 /opt/seafile
 [root@MiWiFi-R1D-srv seafile]# tree -L 2
@@ -56,7 +56,7 @@ tar -xvf seafile-server_7.0.5_x86-64.tar.gz
 - 执行脚本 
 `./setup-seafile-mysql.sh`
 - 并根据提示进行操作
-```
+```s
 What is the name of the server? It will be displayed on the client.
 3 - 15 letters or digits
 [ server name ] SG_Disk
@@ -84,28 +84,28 @@ Please choose a way to initialize seafile databases:
 ```
 - 这里我选择了2，使用另外一台机上已有的数据库
 - 选择1或者数据库与应用服务在同一台机子上类似，根据提示进行选择即可。
-```
+```s
 What is the host of mysql server?
 [ default "localhost" ]172.16.1.15
 ```
 > 由于我选择了2，这里需要提供mysql数据库服务器地址，
 
 
-```
+```s
 From which hosts could the mysql account be used?
 [ default "%" ]
 ```
 > 默认任意都可以
 
 
-```
+```s
 What is the port of mysql server?
 [ default "3306" ]
 ```
 > 默认3306端口，需要可以自行修改，但注意要与你的数据库保持一致，否则连不上
 
 
-```
+```s
 Which mysql user to use for seafile?
 [ mysql user for seafile ]devin
 ```
@@ -113,7 +113,7 @@ Which mysql user to use for seafile?
 - 可自行在数据库上新建一个用户,如devin
 - 新建后进行测试连接，成功才可。
 - 测试连接不成功的话，需要以root用户登录并执行下操作
-```
+```s
 use mysql;
 update user set host = '%' where user = 'devin';
 FLUSH PRIVILEGES;
@@ -142,7 +142,7 @@ verifying user "devin" access to database seahub ...  done
 
 ```
 >  认证通过并输入已有的数据库名，根据提示回车继续
-```
+```s
 ---------------------------------
 This is your configuration
 ---------------------------------
@@ -216,7 +216,7 @@ for information.
 >  数据库等创建、配置成功。
 
 - 此时你的目录应当如下：
-```
+```s
 [root@MiWiFi-R1D-srv seafile]# pwd
 /opt/seafile
 [root@MiWiFi-R1D-srv seafile]# tree -L 2
@@ -257,7 +257,7 @@ for information.
 14 directories, 18 files
 ```
 #### 4. 修改端口配置,conf/gunicorn.conf
-```
+```s
 [root@MiWiFi-R1D-srv conf]# pwd
 /opt/seafile/conf
 [root@MiWiFi-R1D-srv conf]# vi gunicorn.conf
@@ -281,13 +281,13 @@ firewall-cmd --query-port=8000/tcp
 #### 5. 启动服务器
 
 a, 启动seafile
-```
+```s
 [root@MiWiFi-R1D-srv seafile-server-latest]# pwd
 /opt/seafile/seafile-server-latest
 [root@MiWiFi-R1D-srv seafile-server-latest]# ./seafile.sh start
 ```
 b, 启动seahub,第一次启动需要配置帐户信息
-```
+```s
 [root@MiWiFi-R1D-srv seafile-server-latest]# ./seahub.sh start
 LC_ALL is not set in ENV, set to en_US.UTF-8
 Starting seahub at port 8000 ...
@@ -321,13 +321,15 @@ Done.
 > 至此，seafile服务器配置、启动成功，可以正常访问。
 
 #### 6. 访问截图  
-[![20-04-18-1705-1.png](https://i.postimg.cc/7ZthspZp/20-04-18-1705-1.png)](https://postimg.cc/RWfvqpfR)
+[![20-04-18-1705-1.png](https://i.postimg.cc/7ZthspZp/20-04-18-1705-1.png)](https://postimg.cc/RWfvqpfR)  
+
 ---
 ### 7. 自动重启配置  
 为了保证每次重启后seafile等服务能够自动重启，建议配置自动重启脚本文件，具体如下：
 - seafile配置
 　创建seafile单元文件/etc/systemd/system/seafile.service  
-```bash
+
+```s
 [Unit]
 Description=Seafile Server
 After=network.target mysql.service
@@ -345,7 +347,7 @@ WantedBy=multi-user.target
 ```
 - seahub配置
 　创建seahub单元/etc/systemd/system/seahub.service    
-```
+```s
 [Unit]
 Description=Seafile Hub
 After=network.target seafile.service
@@ -361,12 +363,12 @@ Group=root
 [Install]
 WantedBy=multi-user.target 
 ```
-- 启动服务，保证重启后自动执行上述脚本
-`sudo systemctl enable seafile`  
-`sudo systemctl enable seahub`   
-- 验证是否成功
-`sudo systemctl status seafile`
-`sudo systemctl status seahub`
+- 启动服务，保证重启后自动执行上述脚本  
+    `sudo systemctl enable seafile`    
+    `sudo systemctl enable seahub`   
+- 验证是否成功  
+    `sudo systemctl status seafile`  
+    `sudo systemctl status seahub`
 
 
 
