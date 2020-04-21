@@ -95,9 +95,9 @@ nginx: configuration file /usr/local/nginx/conf/nginx.conf test is successful
 登入页面后，需要进入系统设置中对SERVICE_URL、FILE_SERVER_ROOT进行修改。
 
 
-nginx代理前配置类似：
-SERVICE_URL：http://172.16.1.14:8000；
-FILE_SERVER_ROOT：http://172.16.1.14:8082；
+nginx代理前配置类似：<br>
+SERVICE_URL：http://172.16.1.14:8000；<br>
+FILE_SERVER_ROOT：http://172.16.1.14:8082；<br>
 
 
 Ninx代理后可修改为：
