@@ -31,9 +31,9 @@ this is a line
 this is another line
 
 列表嵌套,只需在子列表中的选项添加四个空格即可：
-- first
-    sub1  
-    sub2
+- first  
+    - sub1  
+    - sub2
 - second
 You can also get more tips from: https://www.jianshu.com/p/q81RER
 
