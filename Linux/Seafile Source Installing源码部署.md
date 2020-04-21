@@ -321,6 +321,7 @@ Done.
 > 至此，seafile服务器配置、启动成功，可以正常访问。
 
 #### 6. 访问截图  
+
 [![20-04-18-1705-1.png](https://i.postimg.cc/7ZthspZp/20-04-18-1705-1.png)](https://postimg.cc/RWfvqpfR)  
 
 ---
@@ -329,7 +330,7 @@ Done.
 - seafile配置
 　创建seafile单元文件/etc/systemd/system/seafile.service  
 
-```s
+```javascript
 [Unit]
 Description=Seafile Server
 After=network.target mysql.service
