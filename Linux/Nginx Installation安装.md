@@ -86,7 +86,8 @@ nginx: configuration file /usr/local/nginx/conf/nginx.conf test is successful
 ```
 ---
 ### 8,  浏览访问http://172.16.1.14/
-发现访问不到页面，后面加端口可以访问，说明nginx没有介入。在centos下执行`curl http://172.16.1.14`返回了页面内荣，进一步查看日志也看到了curl成功，http请求失败。再次检查nginx.conf文件发现可能是端口80没有开启，开启80端口即可。最后成功通过Nginx访问页面如下：
+发现访问不到页面，后面加端口可以访问，说明nginx没有代理。在centos下执行`curl http://172.16.1.14`返回了页面内容，进一步查看日志也看到了curl成功，http请求失败。再次检查nginx.conf文件发现可能是端口80没有开启，开启80端口即可。最后成功通过Nginx访问页面如下：
+
 [![20-04-21-1059-1.png](https://i.postimg.cc/v8zXnbW7/20-04-21-1059-1.png)](https://postimg.cc/vD4WFR2D)
 
 ---
