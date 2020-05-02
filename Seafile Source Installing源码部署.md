@@ -24,7 +24,7 @@ tar -xvf seafile-server_7.0.5_x86-64.tar.gz
 `
 
 为了之后的操作与本文一致，请保证此时你的目录如下：
-```s
+```python
 [root@MiWiFi-R1D-srv seafile]# pwd
 /opt/seafile
 [root@MiWiFi-R1D-srv seafile]# tree -L 2
