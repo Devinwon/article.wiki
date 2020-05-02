@@ -113,7 +113,7 @@ Which mysql user to use for seafile?
 - 可自行在数据库上新建一个用户,如devin
 - 新建后进行测试连接，成功才可。
 - 测试连接不成功的话，需要以root用户登录并执行下操作
-```s
+```mysql
 use mysql;
 update user set host = '%' where user = 'devin';
 FLUSH PRIVILEGES;

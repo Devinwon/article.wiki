@@ -57,7 +57,7 @@ docker安装：`curl -sSL https://get.docker.com/ | sh`
 	-d  表示后台运行容器，并返回容器id
 	-t  为容器新输入一个伪终端
 
-- 进入容器：`docker exec -it container_name/container_id /bin/bash`
+- 进入(修改)容器：`docker exec -it container_name/container_id /bin/bash`
 - 退出：`exit`
 - 提交：`docker commit -a "author" -m "message" container_name/container_id`  
 	- new_container_name:tag_name
@@ -79,16 +79,16 @@ docker安装：`curl -sSL https://get.docker.com/ | sh`
 |						|
 -------------------------------------------------
 ```
-- 端口映射： `docker run -itd -p 宿主机端口：容器端口号`
+- 端口映射： `docker run -itd --name=container_Name -p 宿主机端口：容器端口号`
 
-- 文件挂载：`docker run -itd -v /宿主机/文件目录/文件名：/容器/目录/文件名`
+- 文件挂载：`docker run -itd --name=container_Name -v /宿主机/文件目录/文件名：/容器/目录/文件名`
 - 注意：挂载后，本地修改会同步（双向同步）到容器（常用在程序开发、数据备份中...）
 
-- 容器的文件与本地相互复制
+- 容器的文件与本地相互复制(反过来一样)
 `docker cp 容器名：/容器目录/文件名 /宿主机目录/文件名`
 
 
-- 容器互联（容器中间的交互）
+- 容器互联（容器间的交互）
 `docker run -itd --link 要关联的容器名字：容器在被关联的容器中的别名`
 
 - dockfile
