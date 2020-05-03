@@ -49,5 +49,5 @@ this is another line
 - `<sub></sub>`  
     - <sub>右下</sub>
 
-You can also get more tips from: https://www.runoob.com/markdown/md-advance.html
+You can also get more tips from: https://github.com/guodongxiaren/README#%E6%A8%AA%E7%BA%BF
 
