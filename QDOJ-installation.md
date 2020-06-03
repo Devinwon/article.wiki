@@ -43,23 +43,12 @@
 	- ```git clone -b 2.0 https://github.com/QingdaoU/OnlineJudgeDeploy.git && cd OnlineJudgeDeploy```  
 - 4, 运行代码(如果有的镜像下载很慢或失败，尝试更换镜像源)：  
 	- ```docker-compose up -d ``` 
-- 5, 正常情况下经过一会，所有服务启动后就可以正常使用了。
-- 结束  
+- 5, 正常情况下经过一会，所有服务启动后就可以正常使用了。  
 - 附图  
  	- 镜像下载出错（更换docker源）[![2020-06-02-195556.png](https://i.postimg.cc/X7QQDVqr/2020-06-02-195556.png)](https://postimg.cc/JGHNsCb8)
  	- 服务正常状态[![2020-06-02-203530.png](https://i.postimg.cc/85QHrcK0/2020-06-02-203530.png)](https://postimg.cc/zL7Wsz1C)  
  	- 运行首页[![index1.png](https://i.postimg.cc/bJn2kRDx/index1.png)](https://postimg.cc/DJ2ZKLc0)
 
+------
+#### 结束
 
-
-
-
-题库
-http://tk.hustoj.com/
-
-部署成功了哈哈
-
-
-```
-
-```
