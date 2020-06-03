@@ -46,8 +46,13 @@
 - 5, 正常情况下经过一会，所有服务启动后就可以正常使用了。
 - 结束  
 - 附图  
- 	- [下载镜像错误——需要更换docker源](https://i.postimg.cc/X7QQDVqr/2020-06-02-195556.png)  
- 	- [服务正常状态](https://postimg.cc/zL7Wsz1C)
+ 	- 镜像下载出错（更换docker源）[![2020-06-02-203530.png](https://i.postimg.cc/85QHrcK0/2020-06-02-203530.png)](https://postimg.cc/zL7Wsz1C) 
+ 	- 服务正常状态[![2020-06-02-203530.png](https://i.postimg.cc/85QHrcK0/2020-06-02-203530.png)](https://postimg.cc/zL7Wsz1C)  
+ 	- 运行首页[![index1.png](https://i.postimg.cc/bJn2kRDx/index1.png)](https://postimg.cc/DJ2ZKLc0)
+
+
+
+
 
 题库
 http://tk.hustoj.com/
