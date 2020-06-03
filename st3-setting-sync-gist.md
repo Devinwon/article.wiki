@@ -15,3 +15,4 @@
 2-4. 其他终端ST3需要先安装sync插件（这里需要提供配置源的token和gist ID）  
 
 2-5. 其他终端通过安装的sync插件选择Download下载即可。  
+

@@ -29,7 +29,7 @@ docker安装：`curl -sSL https://get.docker.com/ | sh`
 		- `docker search --filter "is-official=true" image_name`  
 		- `docker search --filter "is-automated=true" image_name`  
 		- `docker search --filter stars=3 image_name`
-	  
+	
 - 拉取(下载)镜像  
 	- `docker pull image_name`  
 - 查看镜像  
@@ -51,7 +51,7 @@ docker安装：`curl -sSL https://get.docker.com/ | sh`
 	- 重启 `docker restart container_name/container_id`
 - 删除容器
 	- 删除 `docker rm container_name/container_id`
- 
+
 	-
 	-i  表示以交互模式运行容器
 	-d  表示后台运行容器，并返回容器id
@@ -60,7 +60,7 @@ docker安装：`curl -sSL https://get.docker.com/ | sh`
 - 进入(修改)容器：`docker exec -it container_name/container_id /bin/bash`
 - 退出：`exit`
 - 提交：`docker commit -a "author" -m "message" container_name/container_id`  
-	- new_container_name:tag_name
+	- new_container_name : tag_name
 	- 参数说明:
 		- -a,可选参数，用于指定作者，
 		- -m,可选，提交信息，说明你做了哪些修改
