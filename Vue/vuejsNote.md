@@ -1,6 +1,6 @@
 [TOC]
 
-###  							vus js study notes  	
+## 							vus js study notes  	
 
 ###  1,v-model  
 ```html
@@ -105,6 +105,15 @@ html in vuejs is like "<h1>hello</h1>"
 ```
 
 ### 7,v-for  
+
+v-for 循环，{{$index}} 得到索引
+
+json={a:"apple",b:"bananar",c:"pear"}
+v-for="(k,v) in json"
+vue 2.0 里面可以用 v-for="(value ,key ,index) in arr"来分别获取相印的值
+2.0移除$index 和$key了
+{{ k}} {{ v }} {{$key}}
+
 ```html
 <ul>
 	<li v-for="cat in cats">{{cat}}</li>
@@ -304,3 +313,11 @@ new Vue=({
 视频参考网址：https://www.youtube.com/watch?v=4deVCNJq3qc
 进度：
 32:59（2：58：57）
+
+
+
+v-on:click
+v-on:mouseout
+v-on:nouseover
+v-on:mousedown
+v-on:dblclick //双击

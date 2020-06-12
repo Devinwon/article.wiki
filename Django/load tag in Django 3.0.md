@@ -23,3 +23,11 @@ TEMPLATES = [
     },
 ]
 ```
+
+python manage.py collectstatic
+
+
+
+django使用mysql数据库链接的库
+
+pip install mysqlclient

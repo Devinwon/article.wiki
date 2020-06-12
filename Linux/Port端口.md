@@ -10,7 +10,7 @@
 > 删除指定端口
 ### `firewall-cmd --zone= public --remove-port=80/tcp --permanent`
 
-  
+
 > 重启防火墙（使之生效）
 ### `firewall-cmd --reload`
 
