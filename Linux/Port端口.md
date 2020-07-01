@@ -8,7 +8,7 @@
 ### `firewall-cmd --zone=public --add-port=80/tcp --permanent`
 
 > 删除指定端口
-### `firewall-cmd --zone= public --remove-port=80/tcp --permanent`
+### `firewall-cmd --zone=public --remove-port=80/tcp --permanent`
 
 
 > 重启防火墙（使之生效）
@@ -21,3 +21,6 @@
 ### `systemctl disable firewalld.service`
 
 ### “防火墙开启后，需要重启使操作生效”
+
+状态查看
+firewall-cmd --state
