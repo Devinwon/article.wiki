@@ -12,7 +12,7 @@
 ### 2，方案  
 无论是家庭个人主机，还是公司办公主机，谁都找不到谁。似乎没有解决的办法。如果能找到一个公共主机拥有固定IP，也就是个人主机和办公主机都认识，那么就可以通过公共主机的桥梁作用（ssh反向），让个人主机和办公主机之间间接相连，如示意图2。     
 [![cant-conn-direct-2.jpg](https://i.postimg.cc/yxQXzfVT/cant-conn-direct-2.jpg)](https://postimg.cc/BPF1TBP8)  
-							图2
+							                                                            图2
 
 
 
@@ -40,12 +40,24 @@ ssh 登录public server，端口是22
 ```
 
 
+- private PC---->public server,在**private PC**上通过ssh登录到public PC，   命令如下：  
 
+    `ssh public_server_user_name@public_server -p 22`  ,这样就远程登录到了public server,如图3中（2）所示。  
+    
+- 在**public server**上执行端口转发，命令如下：  
 
-- 
-- 
-- - 在Public server上执行端口转发，
+    `ssh public_server_user_name@public_server -p 2022`,  
 
+    这样端口就被转发到了work PC 的22端口，输入口令信息后就登入到了work PC中。从而通过public server就在private PC---->work PC建立了连接。  
+    
+### 4，优化  
+上述方式中，通过ssh 在work PC主动连接-->public server,会存在掉线退出的情况，需要保持连接。一旦掉线，就再次发起连接，需要借助autoshh。 因此，图步骤1中的命令相应修改为：  
+`autossh -M 9022 -NfR 2022:work_PC:22 public_server_user_name@public_server -p 22`
+
+> 参数说明：     
+```
+-M 9022：work PC上的端口（9022），用于监听work PC--->public server的ssh连接，一旦断开，就再次连接。
+```
 
 
 
