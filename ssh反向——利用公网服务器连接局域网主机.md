@@ -11,7 +11,7 @@
 
 ### 2，方案  
 无论是家庭个人主机，还是公司办公主机，谁都找不到谁。似乎没有解决的办法。如果能找到一个公共主机拥有固定IP，也就是个人主机和办公主机都认识，那么就可以通过公共主机的桥梁作用（ssh反向），让个人主机和办公主机之间间接相连，如示意图2。     
-[![cant-conn-direct-2.jpg](https://i.postimg.cc/yxQXzfVT/cant-conn-direct-2.jpg)](https://postimg.cc/BPF1TBP8)  
+[![cant-conn-direct-p2-small.jpg](https://i.postimg.cc/d3WdXvr0/cant-conn-direct-p2-small.jpg)](https://postimg.cc/PvwPpg6G)     
 							                                                            图2
 
 
@@ -24,7 +24,10 @@
 |work PC|22|ssh|
 |public server|2022|映射work PC ssh port(22)|
 |public server|22|ssh|
-- 首先在**work PC**上执行操作，让work PC主动连接-->public server，命令如下：  
+- 首先在**work PC**上执行操作，让work PC主动连接-->public server，见图3中步骤（1），    
+[![cant-conn-direct-3-step.jpg](https://i.postimg.cc/NjvfcSDG/cant-conn-direct-3-step.jpg)](https://postimg.cc/8jwVdyxx)
+                     图3
+命令如下：  
 `ssh -NfR 2022:work_PC:22 public_server_user_name@public_server -p 22` 
 > 参数说明：     
 ```
@@ -40,11 +43,11 @@ ssh 登录public server，端口是22
 ```
 
 
-- private PC---->public server,在**private PC**上通过ssh登录到public PC，   命令如下：  
+- private PC---->public server,在**private PC**上通过ssh登录到public PC，图3中步骤（2）   命令如下：  
 
     `ssh public_server_user_name@public_server -p 22`  ,这样就远程登录到了public server,如图3中（2）所示。  
     
-- 在**public server**上执行端口转发，命令如下：  
+- 在**public server**上执行端口转发，图3中步骤（3），命令如下：  
 
     `ssh public_server_user_name@public_server -p 2022`,  
 
@@ -58,89 +61,23 @@ ssh 登录public server，端口是22
 ```
 -M 9022：work PC上的端口（9022），用于监听work PC--->public server的ssh连接，一旦断开，就再次连接。
 ```
+- 其他问题：
+	- 怎么知道端口转发成功呢？图3步骤（1）执行完后，在public serverz中通过`netstat -ntlp`查看，端口2022被监听就说明成功了。
+	- 如何免密码登录，密钥复制到work PC中即可。
+	- 如何web映射呢？同样是端口哦  
+
+### 5，可能错误  
+- 开启public server端口转发
+
+### 6，参考  
+- https://www.jb51.net/article/112524.htm
+
+- https://blog.csdn.net/bgao86/article/details/80233913
+- https://segmentfault.com/a/1190000007512451
+- [https://easylife.tw/entry/Reverse-SSH-Tunnel%E5%AF%A6%E9%9A%9B%E9%81%8B%E7%94%A8%EF%BC%8C%E6%90%AD%E9%85%8Dauotssh%E6%B0%B8%E4%B8%8D%E6%96%B7%E7%B7%9A%EF%BC%8Cputty%E5%BB%BA%E7%AB%8B%E5%8F%8D%E5%90%91tunnel](https://easylife.tw/entry/Reverse-SSH-Tunnel實際運用，搭配auotssh永不斷線，putty建立反向tunnel)
+
+- https://steemit.com/cn/@hahadaxia/ssh
+- https://www.cnblogs.com/felixnet/p/7767191.html
 
 
 
-
-https://www.jb51.net/article/112524.htm
-
-内网服务器主动到公网主机
-
-$ ssh -NfR 1111:localhost:22 username@servername -p 22
-
-
-
-公网主机查看端口已被监听
-
-$ ss -ant |grep 1111
-LISTEN  0  128    127.0.0.1:1111      *:*
-
-
-
-公网主机中执行，就可以链接到内网主机
-
-```
-ssh` `username@localhost -p1111
-```
-
-上述情况下，不稳定会掉线
-
-内网主机上执行
-$ autossh -M 2222 -NfR 1111:localhost:22 username@servername -p 22
-
-
-https://blog.csdn.net/bgao86/article/details/80233913
-
-
-
-```
-ssh -NfR 4312:localhost:1312 root@104.225.239.209 -p 26447
-```
-
-内网主机  10.100.50.100          22(ssh)    80
-
-外网主机  104.225.239.209      4312       8061
-
-ssh -NfR 4312:localhost:22 root@104.225.239.209 -p 26447
-
-外网主机上执行
-
-ssh root@localhost -p 4312
-
-
-
-（如何web映射呢？同样是端口哦）
-
-参考：
-
-https://segmentfault.com/a/1190000007512451
-
-[https://easylife.tw/entry/Reverse-SSH-Tunnel%E5%AF%A6%E9%9A%9B%E9%81%8B%E7%94%A8%EF%BC%8C%E6%90%AD%E9%85%8Dauotssh%E6%B0%B8%E4%B8%8D%E6%96%B7%E7%B7%9A%EF%BC%8Cputty%E5%BB%BA%E7%AB%8B%E5%8F%8D%E5%90%91tunnel](https://easylife.tw/entry/Reverse-SSH-Tunnel實際運用，搭配auotssh永不斷線，putty建立反向tunnel)
-
-
-
-https://steemit.com/cn/@hahadaxia/ssh
-
-
-
-https://www.cnblogs.com/felixnet/p/7767191.html
-
-内网主机监听连接状态端口：4444
-
-autossh -M 4444 -NfR 4312:localhost:22 root@104.225.239.209 -p 26447
-
-netstat -ntlp
-
-
-
-
-
-
-
-查看端口请情况
-
-netstat -tnl | grep 127.0.0.1
-
-```
-
-```
