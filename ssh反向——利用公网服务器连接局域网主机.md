@@ -26,10 +26,12 @@
 |public server|2022|映射work PC ssh port(22)|
 |public server|22|ssh|
 - 首先在**work PC**上执行操作，让work PC主动连接-->public server，见图3中步骤（1），    
-[![cant-conn-direct-3-step.jpg](https://i.postimg.cc/NjvfcSDG/cant-conn-direct-3-step.jpg)](https://postimg.cc/8jwVdyxx)
-                     图3
-命令如下：  
-`ssh -NfR 2022:work_PC:22 public_server_user_name@public_server -p 22` 
+  [![cant-conn-direct-3-step.jpg](https://i.postimg.cc/NjvfcSDG/cant-conn-direct-3-step.jpg)](https://postimg.cc/8jwVdyxx)
+                           
+
+  ​                       图3     
+  命令如下：  
+  `ssh -NfR 2022:work_PC:22 public_server_user_name@public_server -p 22` 
 > 参数说明：     
 ```
 -f,后台执行  
