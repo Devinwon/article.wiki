@@ -3,7 +3,8 @@
 ## SSH反向——利用公网服务器连接局域网主机
 ### 1，需求  
 程序员的办公电脑一般都是不关机的，以防下班后有突发的需要被老板紧急召回干活。如果是凌晨深夜，那就更惨了。但往往是通勤2小时，干活1分钟。显然，如果能在家里解决，何必劳力费时来到公司呢！那么现在的困惑就是，公司员工的电脑一般都是位于公司内网，没有固定的公网IP，无法从家里直接相连，见图1。
-[![01-cant-conn-direct.jpg](https://i.postimg.cc/y6pwBr4S/01-cant-conn-direct.jpg)](https://postimg.cc/DmsCP6z2)     
+
+[![01-cant-conn-direct-2.jpg](https://i.postimg.cc/jdh39zW3/01-cant-conn-direct-2.jpg)](https://postimg.cc/crrcttBf)    
 
 ​                    																	   图1    
 
@@ -43,7 +44,7 @@ ssh 登录public server，端口是22
 ```
 
 
-- private PC---->public server,在**private PC**上通过ssh登录到public PC，图3中步骤（2）   命令如下：  
+- private PC---->public server,在**private PC**上通过ssh登录到public PC，图3中步骤（2）。  命令如下：  
 
     `ssh public_server_user_name@public_server -p 22`  ,这样就远程登录到了public server,如图3中（2）所示。  
     
